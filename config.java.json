@@ -1,0 +1,13 @@
+{
+
+   "generateAliasAsModel": true,
+
+   "hideGenerationTimestamp": true,
+
+   "library": "jersey2",
+
+   "dateLibrary": "joda",
+
+   "java8": true
+
+}
