@@ -1,0 +1,56 @@
+# Org.OpenAPITools.Model.BusinessIncomeStatement
+Business Income Statement for IRS Form 1040 Schedule C
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**TaxYear** | **int** | The four-digit year for which a tax form applies. FDX Tax data API was completed with v3.0 in fall of 2018 | [optional] 
+**Corrected** | **bool** | True to indicate this is a corrected tax form | [optional] 
+**AccountId** | **string** | Value for a unique identifier | [optional] 
+**TaxFormId** | **string** | Value for a unique identifier | [optional] 
+**TaxFormDate** | **DateOnly** | ISO 8601 full-date in format &#39;YYYY-MM-DD&#39; according to [IETF RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339.html#section-5.6) | [optional] 
+**AdditionalInformation** | **string** | Additional explanation text or content about this tax form | [optional] 
+**TaxFormType** | **TaxFormType** |  | [optional] 
+**Issuer** | [**TaxParty**](TaxParty.md) |  | [optional] 
+**Recipient** | [**TaxParty**](TaxParty.md) |  | [optional] 
+**Attributes** | [**List&lt;TaxFormAttribute&gt;**](TaxFormAttribute.md) | Additional attributes for this tax form when defined fields are not available. Some specific additional attributes already defined by providers: Fields required by [IRS FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire): Name Control, Type of Identification Number (EIN, SSN, ITIN, ATIN). (ATIN is tax ID number for pending adoptions.) Tax form provider field for taxpayer notification: Recipient Email Address. | [optional] 
+**Error** | [**Error**](Error.md) |  | [optional] 
+**Links** | [**HateoasLinks**](HateoasLinks.md) |  | [optional] 
+**BusinessName** | **string** | Box C, Business name | [optional] 
+**Sales** | **decimal** | Box 1, Gross receipts or sales | [optional] 
+**Returns** | **decimal** | Box 2, Returns and allowances | [optional] 
+**OtherIncome** | [**List&lt;DescriptionAmount&gt;**](DescriptionAmount.md) | Box 6, Other income, including federal and state gasoline or fuel tax credit or refund | [optional] 
+**Advertising** | **decimal** | Box 8, Advertising | [optional] 
+**CarAndTruck** | **decimal** | Box 9, Car and truck expenses | [optional] 
+**Commissions** | **decimal** | Box 10, Commissions and fees | [optional] 
+**ContractLabor** | **decimal** | Box 11, Contract labor | [optional] 
+**Depletion** | **decimal** | Box 12, Depletion | [optional] 
+**Depreciation** | **decimal** | Box 13, Depreciation | [optional] 
+**EmployeeBenefits** | **decimal** | Box 14, Employee benefit programs | [optional] 
+**Insurance** | **decimal** | Box 15, Insurance | [optional] 
+**MortgageInterest** | **decimal** | Box 16a, Mortgage interest | [optional] 
+**OtherInterest** | **decimal** | Box 16b, Other interest | [optional] 
+**Legal** | **decimal** | Box 17, Legal and professional services | [optional] 
+**Office** | **decimal** | Box 18, Office expense | [optional] 
+**Pension** | **decimal** | Box 19, Pension and profit-sharing plans | [optional] 
+**EquipmentRent** | **decimal** | Box 20a, Equipment rent | [optional] 
+**OtherRent** | **decimal** | Box 20b, Other rent | [optional] 
+**Repairs** | **decimal** | Box 21, Repairs and maintenance | [optional] 
+**Supplies** | **decimal** | Box 22, Supplies | [optional] 
+**Taxes** | **decimal** | Box 23, Taxes and licenses | [optional] 
+**Travel** | **decimal** | Box 24a, Travel | [optional] 
+**Meals** | **decimal** | Box 24b, Deductible meals | [optional] 
+**Utilities** | **decimal** | Box 25, Utilities | [optional] 
+**Wages** | **decimal** | Box 26, Wages | [optional] 
+**OtherExpenses** | [**List&lt;DescriptionAmount&gt;**](DescriptionAmount.md) | Box 27, Other expenses | [optional] 
+**BeginningInventory** | **decimal** | Box 35, Inventory at beginning of year | [optional] 
+**Purchases** | **decimal** | Box 36, Purchases | [optional] 
+**CostOfLabor** | **decimal** | Box 37, Cost of labor | [optional] 
+**Materials** | **decimal** | Box 38, Materials and supplies | [optional] 
+**OtherCosts** | [**List&lt;DescriptionAmount&gt;**](DescriptionAmount.md) | Box 39, Other costs | [optional] 
+**EndingInventory** | **decimal** | Box 41, Inventory at end of year | [optional] 
+**CapitalExpenditures** | [**List&lt;DateAmount&gt;**](DateAmount.md) | Capital expenditures, for use in calculating Depreciation | [optional] 
+
+[[Back to Model list]](../../README.md#documentation-for-models) [[Back to API list]](../../README.md#documentation-for-api-endpoints) [[Back to README]](../../README.md)
+

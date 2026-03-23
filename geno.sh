@@ -36,7 +36,7 @@ source "$HOME/.sdkman/bin/sdkman-init.sh"
 sdk use java 11.0.15-zulu
 
 # See https://openapi-generator.tech/docs/generators/ruby
-# doCodeGen fdxapi.tax.yaml ruby
+doCodeGen fdxapi.tax.yaml ruby
 
 # See https://openapi-generator.tech/docs/generators/openapi
 doCodeGen fdxapi.tax.yaml openapi
@@ -45,13 +45,13 @@ doCodeGen fdxapi.tax.yaml openapi
 doCodeGen fdxapi.tax.yaml openapi-yaml
 
 # https://openapi-generator.tech/docs/generators/typescript-angular
-# doCodeGen fdxapi.tax.yaml typescript-angular
+doCodeGen fdxapi.tax.yaml typescript-angular
 
 # https://openapi-generator.tech/docs/generators/csharp
-# doCodeGen fdxapi.tax.yaml csharp
+doCodeGen fdxapi.tax.yaml csharp
 
 # https://openapi-generator.tech/docs/generators/java
-# doCodeGen fdxapi.tax.yaml java
+doCodeGen fdxapi.tax.yaml java
 
 # https://openapi-generator.tech/docs/generators/python
-# doCodeGen fdxapi.tax.yaml python
+doCodeGen fdxapi.tax.yaml python

@@ -1,0 +1,58 @@
+# Org.OpenAPITools.Model.FarmIncomeStatement
+Farm Income Statement for IRS Form 1040 Schedule F
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**TaxYear** | **int** | The four-digit year for which a tax form applies. FDX Tax data API was completed with v3.0 in fall of 2018 | [optional] 
+**Corrected** | **bool** | True to indicate this is a corrected tax form | [optional] 
+**AccountId** | **string** | Value for a unique identifier | [optional] 
+**TaxFormId** | **string** | Value for a unique identifier | [optional] 
+**TaxFormDate** | **DateOnly** | ISO 8601 full-date in format &#39;YYYY-MM-DD&#39; according to [IETF RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339.html#section-5.6) | [optional] 
+**AdditionalInformation** | **string** | Additional explanation text or content about this tax form | [optional] 
+**TaxFormType** | **TaxFormType** |  | [optional] 
+**Issuer** | [**TaxParty**](TaxParty.md) |  | [optional] 
+**Recipient** | [**TaxParty**](TaxParty.md) |  | [optional] 
+**Attributes** | [**List&lt;TaxFormAttribute&gt;**](TaxFormAttribute.md) | Additional attributes for this tax form when defined fields are not available. Some specific additional attributes already defined by providers: Fields required by [IRS FIRE](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire): Name Control, Type of Identification Number (EIN, SSN, ITIN, ATIN). (ATIN is tax ID number for pending adoptions.) Tax form provider field for taxpayer notification: Recipient Email Address. | [optional] 
+**Error** | [**Error**](Error.md) |  | [optional] 
+**Links** | [**HateoasLinks**](HateoasLinks.md) |  | [optional] 
+**CropOrActivity** | **string** | Box A, Principal crop or activity | [optional] 
+**Sales** | **decimal** | Box 1a, Sales of livestock and other resale items | [optional] 
+**CostOfItemsSold** | **decimal** | Box 1b, Cost or other basis of livestock or other items | [optional] 
+**SalesOfRaised** | **decimal** | Box 2, Sales of livestock, produce, grains, and other products you raised | [optional] 
+**CoopDistributions** | **decimal** | Box 3a, Cooperative distributions | [optional] 
+**AgProgramPayments** | **decimal** | Box 4a, Agricultural program payments | [optional] 
+**CccLoans** | **decimal** | Box 5a, Commodity Credit Corporation (CCC) loans reported under election | [optional] 
+**CropInsuranceProceeds** | **decimal** | Box 6a, Crop insurance proceeds and federal crop disaster payments | [optional] 
+**CustomHireIncome** | **decimal** | Box 7, Custom hire (machine work) income | [optional] 
+**OtherIncome** | [**List&lt;DescriptionAmount&gt;**](DescriptionAmount.md) | Box 8, Other income | [optional] 
+**CarAndTruck** | **decimal** | Box 10, Car and truck expenses | [optional] 
+**Chemicals** | **decimal** | Box 11, Chemicals | [optional] 
+**Conservation** | **decimal** | Box 12, Conservation expenses | [optional] 
+**CustomHireExpenses** | **decimal** | Box 13, Custom hire (machine work)  | [optional] 
+**Depreciation** | **decimal** | Box 14, Depreciation | [optional] 
+**EmployeeBenefitPrograms** | **decimal** | Box 15, Employee benefit programs | [optional] 
+**Feed** | **decimal** | Box 16, Feed | [optional] 
+**Fertilizers** | **decimal** | Box 17, Fertilizers and lime | [optional] 
+**Freight** | **decimal** | Box 18, Freight and trucking | [optional] 
+**Fuel** | **decimal** | Box 19, Gasoline, fuel, and oil | [optional] 
+**Insurance** | **decimal** | Box 20, Insurance (other than health) | [optional] 
+**MortgageInterest** | **decimal** | Box 21a, Mortgage Interest | [optional] 
+**OtherInterest** | **decimal** | Box 21b, Other interest | [optional] 
+**LaborHired** | **decimal** | Box 22, Labor hired | [optional] 
+**Pension** | **decimal** | Box 23, Pension and profit-sharing plans | [optional] 
+**EquipmentRent** | **decimal** | Box 24a, Rent or lease: Vehicles, machinery, equipment | [optional] 
+**OtherRent** | **decimal** | Box 24b, Rent or lease: Other | [optional] 
+**Repairs** | **decimal** | Box 25, Repairs and maintenance | [optional] 
+**Seeds** | **decimal** | Box 26, Seeds and plants | [optional] 
+**Storage** | **decimal** | Box 27, Storage and warehousing | [optional] 
+**Supplies** | **decimal** | Box 28, Supplies | [optional] 
+**Taxes** | **decimal** | Box 29, Taxes | [optional] 
+**Utilities** | **decimal** | Box 30, Utilities | [optional] 
+**Veterinary** | **decimal** | Box 31, Veterinary, breeding, and medicine | [optional] 
+**OtherExpenses** | [**List&lt;DescriptionAmount&gt;**](DescriptionAmount.md) | Box 32, Other expenses | [optional] 
+**CapitalExpenditures** | [**List&lt;DateAmount&gt;**](DateAmount.md) | Capital expenditures, for use in calculating Depreciation | [optional] 
+
+[[Back to Model list]](../../README.md#documentation-for-models) [[Back to API list]](../../README.md#documentation-for-api-endpoints) [[Back to README]](../../README.md)
+

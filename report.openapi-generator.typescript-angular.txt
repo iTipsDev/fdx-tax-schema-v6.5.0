@@ -1,0 +1,304 @@
+[main] INFO  o.o.codegen.DefaultGenerator - Generating with dryRun=false
+[main] INFO  o.o.c.ignore.CodegenIgnoreProcessor - No .openapi-generator-ignore file found.
+[main] INFO  o.o.codegen.DefaultGenerator - OpenAPI Generator: typescript-angular (client)
+[main] INFO  o.o.codegen.DefaultGenerator - Generator 'typescript-angular' is considered stable.
+[main] INFO  o.o.c.l.AbstractTypeScriptClientCodegen - Hint: Environment variable 'TS_POST_PROCESS_FILE' (optional) not defined. E.g. to format the source code, please try 'export TS_POST_PROCESS_FILE="/usr/local/bin/prettier --write"' (Linux/Mac)
+[main] INFO  o.o.c.l.AbstractTypeScriptClientCodegen - Note: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[main] INFO  o.o.c.l.TypeScriptAngularClientCodegen - generating code for Angular 21.0.0 ...
+[main] INFO  o.o.c.l.TypeScriptAngularClientCodegen -   (you can select the angular version by setting the additionalProperties (--additional-properties in CLI) ngVersion)
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./actorType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./address.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./basicAuthCredentials.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./basicAuthForQR.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./businessIncomeStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./businessName.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./codeAmount.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./contentTypes.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./coverageMonth.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./cryptocurrencyGainOrLoss.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./cryptocurrencyTaxStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./dateAmount.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./descriptionAmount.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./digitalAssetDetail.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./expiredOptionType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./farmIncomeStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./farmRentalIncomeStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./fdxVersion.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./fiAttribute.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./form1042Agent.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./form1042Recipient.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./hateoasLink.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./hateoasLinks.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./healthInsuranceCoverage.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./healthInsuranceCoveredIndividual.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./healthInsuranceMarketplaceCoveredIndividual.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./httpAction.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./individualName.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./investmentSaleType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./iso3166CountryCode.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1AlternativeMinimumTax.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1AlternativeMinimumTaxDrilling.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1InterestIncome.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1OtherDeductions.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1OtherIncome.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1QbiPartnerSpecificItems.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1StatementA.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1StatementAQbiItems.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1StatementC.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1StatementCQbiItems.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./k1Supplemental.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./localTaxWithholding.ts
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] WARN  o.o.c.l.AbstractTypeScriptClientCodegen - Error (model name matches existing language type) cannot be used as a model name. Renamed to ModelError
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./modelError.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./monthAbbreviation.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./monthAmount.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./nameAddress.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./nameAddressPhone.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./offerOfHealthInsuranceCoverage.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./rentalIncomeStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./resultType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./retirementPlanType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./royaltyIncomeStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./saleProceedsType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./saleTermType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./securityDetail.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./stateAndLocalTaxWithholding.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./stateCode.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./stateTaxWithholding.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1041K1.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1042S.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1065K1.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1065K3.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1095A.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1095B.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1095C.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1097Btc.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098C.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098E.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098Ma.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098Q.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1098T.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099A.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099B.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099C.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Cap.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099ConsolidatedStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Da.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Div.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099G.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099H.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Int.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099K.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Ls.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Ltc.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Misc.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Nec.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Oid.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Patr.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Q.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Qa.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099R.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099S.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Sa.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1099Sb.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax1120SK1.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax2439.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax3921.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax3922.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax5227K1.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax5498.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax5498Esa.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax5498Qa.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./tax5498Sa.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxData.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxDataForQR.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxDataType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxFormAttribute.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxFormType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxParty.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxPartyType.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxRefundDirectDeposit.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxStatement.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxStatementList.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxW2.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxW2C.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./taxW2G.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./telephoneNetwork.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./telephoneNumber.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./telephoneNumberPlusExtension.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/./telephoneNumberPurpose.ts
+[main] WARN  o.o.codegen.utils.ExamplesUtils - More than one content media type found in response. Only response examples of the application/json will be taken for codegen.
+[main] WARN  o.o.codegen.utils.ModelUtils - Failed to get the schema name: null
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/api/submitTaxForms.service.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/api/taxForms.service.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/model/models.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/api/api.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/index.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/api.module.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/provide-api.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/configuration.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/api.base.service.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/variables.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/encoder.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/param.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/.gitignore
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/git_push.sh
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/query.params.ts
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/README.md
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/.openapi-generator-ignore
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/.openapi-generator/VERSION
+[main] INFO  o.o.codegen.TemplateManager - writing file /Users/brucewilcox/dev/schemas-fdx-github/fdx-tax-schema-v6.5.0-github/openapi-generator/typescript-angular/.openapi-generator/FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################

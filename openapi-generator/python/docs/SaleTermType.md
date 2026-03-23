@@ -1,0 +1,13 @@
+# SaleTermType
+
+Long or short term. Used by Form 1099-B
+
+## Enum
+
+* `LONG` (value: `'LONG'`)
+
+* `SHORT` (value: `'SHORT'`)
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
